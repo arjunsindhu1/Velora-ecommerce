@@ -1,0 +1,6 @@
+{
+  "name": "VELORA",
+  "description": "World-class premium eCommerce fashion website inspired by Apple's design philosophy, modern luxury brands, and high-end SaaS experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
